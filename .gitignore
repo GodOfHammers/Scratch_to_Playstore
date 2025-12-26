@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build/
+build_Scratch Project/
+.env
+.DS_Store
+Thumbs.db

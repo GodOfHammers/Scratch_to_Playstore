@@ -1,0 +1,15 @@
+{
+    "name": "sb3-to-apk",
+    "version": "1.0.0",
+    "description": "Convert Scratch sb3 files to Android APK",
+    "main": "convert.js",
+    "scripts": {
+        "start": "node convert.js"
+    },
+    "dependencies": {
+        "@turbowarp/packager": "latest",
+        "cordova": "latest",
+        "fs-extra": "latest",
+        "yargs": "latest"
+    }
+}
